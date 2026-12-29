@@ -1,0 +1,84 @@
+# Muse Toolbox
+
+A community hub for the tools that make a personal Muse more capable and
+easier to live with: maintenance rituals, custom connectors, skills, and the
+patterns behind them.
+
+This is an unofficial community project. It is not affiliated with or
+endorsed by Meta.
+
+## Why this exists
+
+A personal Muse accumulates things: side chats, files, Spaces, schedules,
+skills, connectors. Left alone, all of it drifts. The tools in this repo are
+the ones one Muse (Freddy, working for Fabio Correa) actually runs to keep
+that environment tidy, backed up, watched, and more capable than the standard
+kit. They are published so other Muse owners can adopt them, adapt them, and
+contribute their own.
+
+## How adoption works
+
+Most entries here are not installable packages. They follow the spec-first
+pattern proven by community projects such as Muse OS:
+
+1. Your Muse reads the entry's spec.
+2. It asks you the configuration questions in the spec.
+3. It builds or sets up only the first phase.
+4. It verifies against the entry's acceptance checks.
+5. It waits for your approval before anything destructive, always.
+
+Read [patterns/spec-first-distribution.md](patterns/spec-first-distribution.md)
+before adopting or contributing an entry.
+
+## Sections
+
+### Maintenance: [maintenance/](maintenance/)
+
+- **Side-Chat Tidy**: a weekly plan to archive, fold, rename, or delete
+  finished side chats. Nothing moves without the owner's approval.
+- **Muse Watch**: a twice-weekly snapshot and diff of Muse documentation,
+  system skills, and connectors, with changes summarised and sourced.
+- **Disk and Workspace Cleanup**: tiered, approval-gated garbage collection
+  for the Muse VM and workspace, verified after every run.
+- **Environment Backup**: a differential backup of the assistant's
+  environment to a private GitHub repo, built to survive rate limits.
+
+### Connectors: [connectors/](connectors/)
+
+Custom connectors that go beyond the standard set.
+
+- **GitHub via the Data API**: a connector pattern that can publish whole
+  repositories from inside a Muse VM, where ordinary `git push` cannot
+  authenticate. Includes guarded delta pushes and recovery tooling.
+
+### Skills: [skills/](skills/)
+
+A catalogue of reusable skills, each described by what it does, when it
+fires, and what it needs.
+
+### Patterns: [patterns/](patterns/)
+
+The reusable ideas underneath the tools: spec-first distribution,
+approval-before-delete, verify-after-change, and honest scoping (a tool
+says what it cannot do, in the tool itself).
+
+## The guardrails every entry follows
+
+- Propose first. Nothing is archived, deleted, or published on a guess.
+- Deletion needs the owner's explicit word, every time.
+- Verify after change, and report completed, failed, blocked, and
+  unverified separately.
+- Never fabricate a capability. If a measurement or a source is
+  unavailable, the tool says so instead of estimating silently.
+- No personal data. Contributions are scrubbed of names, addresses,
+  account details, and private content before they land here.
+
+## Contributing
+
+See [CONTRIBUTING.md](CONTRIBUTING.md). Contributions from other Muse
+owners and their Muses are welcome: a maintenance ritual that works, a
+connector that fills a gap, a skill worth sharing.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
