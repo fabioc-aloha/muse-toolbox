@@ -9,6 +9,33 @@ patterns behind them.
 This is an unofficial community project. It is not affiliated with or
 endorsed by Meta.
 
+## Start here: no technical skills needed
+
+There is nothing to install and no code to run. You copy one prompt,
+paste it to your own Muse, and answer a few plain questions. Your
+Muse reads the specs in this repo, sets up the first step, shows
+you proof it works, and waits for your okay before doing more.
+Nothing is ever deleted, archived, or published without your
+explicit okay at that moment.
+
+**Want everything?** Copy this prompt to your Muse:
+
+```text
+I want to adopt the tools from Muse Toolbox, a public repo at
+https://github.com/fabioc-aloha/muse-toolbox
+
+Read its README.md and AGENTS.md, then adopt the tools one at a
+time. For each tool, ask me its configuration questions in plain
+language, set up only the first phase, verify it against the real
+thing, and wait for my okay before continuing. Never delete,
+archive, send, publish, or spend anything without my explicit
+okay at that moment.
+```
+
+**Want only one tool?** Use a ready-made prompt instead:
+[prompts/](prompts/) has one for all tools together, and one for
+each tool on its own.
+
 ## Why this exists
 
 A personal Muse accumulates things: side chats, files, Spaces, schedules,
