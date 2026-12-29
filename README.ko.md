@@ -1,5 +1,7 @@
 # Muse Toolbox
 
+![Muse Toolbox](assets/banner-muse-toolbox.svg)
+
 개인 Muse를 더 유능하고 함께 살기 편하게 만드는 도구를 위한 커뮤니티 허브입니다. 유지 관리 의식, 맞춤 커넥터, 스킬, 그리고 그 이면의 패턴을 다룹니다.
 
 이 프로젝트는 비공식 커뮤니티 프로젝트입니다. Meta와 제휴 관계가 없으며, Meta의 보증을 받지 않습니다.

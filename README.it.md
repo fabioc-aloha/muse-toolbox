@@ -1,5 +1,7 @@
 # Muse Toolbox
 
+![Muse Toolbox](assets/banner-muse-toolbox.svg)
+
 Un hub comunitario per gli strumenti che rendono un Muse personale più capace e
 più facile da gestire: rituali di manutenzione, connettori personalizzati, skill
 e i pattern che li sostengono.

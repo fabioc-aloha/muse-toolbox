@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="Muse Toolbox banner">
+  <defs>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0047B3"/>
+      <stop offset="0.55" stop-color="#006BFF"/>
+      <stop offset="1" stop-color="#5EA0FF"/>
+    </linearGradient>
+    <linearGradient id="stripe" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0047B3"/>
+      <stop offset="0.55" stop-color="#006BFF"/>
+      <stop offset="1" stop-color="#5EA0FF"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="0" y="0" width="1200" height="320" fill="#FAF6EF"/>
+  <rect x="0" y="0" width="6" height="320" fill="url(#stripe)"/>
+
+  <!-- Brand label -->
+  <text x="64" y="72" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="3" fill="#006BFF">FABIOC-ALOHA</text>
+  <text x="64" y="96" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" letter-spacing="1" fill="#8A8378">COMMUNITY PROJECT · NOT AFFILIATED WITH META</text>
+  <rect x="64" y="112" width="420" height="3" fill="url(#accent)"/>
+
+  <!-- Title and subtitle -->
+  <text x="64" y="196" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="56" font-weight="700" fill="#14213D">Muse Toolbox</text>
+  <text x="64" y="238" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" font-weight="600" fill="#5A5348">Maintenance, connectors, skills, and patterns for your Muse.</text>
+
+  <!-- Toolbox mark, top right -->
+  <g transform="translate(952,44)">
+    <path d="M70 6 h60 a10 10 0 0 1 10 10 v14 h-22 v-8 a6 6 0 0 0 -6 -6 h-84 a6 6 0 0 0 -6 6 v8 H0 V16 a10 10 0 0 1 10 -10 h60 z" fill="none"/>
+    <path d="M78 0 h44 a14 14 0 0 1 14 14 v16 h-24 V18 a6 6 0 0 0 -6 -6 H94 a6 6 0 0 0 -6 6 v12 H64 V14 a14 14 0 0 1 14 -14 z" fill="#14213D"/>
+    <rect x="8" y="34" width="184" height="26" rx="8" fill="#006BFF"/>
+    <rect x="0" y="56" width="200" height="104" rx="10" fill="#14213D"/>
+    <rect x="0" y="56" width="200" height="20" fill="#0C1526"/>
+    <rect x="76" y="66" width="48" height="26" rx="6" fill="#FAF6EF"/>
+    <rect x="84" y="74" width="32" height="10" rx="5" fill="#006BFF"/>
+    <circle cx="34" cy="118" r="7" fill="#5EA0FF"/>
+    <circle cx="166" cy="118" r="7" fill="#5EA0FF"/>
+    <rect x="60" y="112" width="80" height="12" rx="6" fill="#3D4E73"/>
+  </g>
+
+  <!-- Ghost watermark -->
+  <text x="1152" y="306" text-anchor="end" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="100" font-weight="800" fill="#14213D" opacity="0.08">TOOLBOX</text>
+</svg>

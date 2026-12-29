@@ -1,5 +1,7 @@
 # Muse Toolbox
 
+![Muse Toolbox](assets/banner-muse-toolbox.svg)
+
 個人の Muse をより高機能にし、より扱いやすくするためのツールのコミュニティ
 ハブです。メンテナンスの手順、カスタムコネクタ、スキル、そしてその基盤と
 なるパターンを集めています。

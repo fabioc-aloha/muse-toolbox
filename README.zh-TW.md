@@ -1,5 +1,7 @@
 # Muse Toolbox
 
+![Muse Toolbox](assets/banner-muse-toolbox.svg)
+
 一個社群中心，匯集讓個人 Muse 更強大、也更容易共處的工具：維護儀式、自訂連接器、技能，以及它們背後的模式。
 
 這是一個非官方的社群專案。它與 Meta 沒有任何關聯，也未獲得 Meta 的背書。

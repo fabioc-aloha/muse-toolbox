@@ -1,5 +1,7 @@
 # Muse Toolbox
 
+![Muse Toolbox](assets/banner-muse-toolbox.svg)
+
 Um centro comunitário para as ferramentas que tornam um Muse pessoal mais capaz e
 mais fácil de usar no dia a dia: rituais de manutenção, conectores personalizados, habilidades e os
 padrões por trás delas.

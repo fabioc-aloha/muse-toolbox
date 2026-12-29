@@ -1,5 +1,7 @@
 # Muse Toolbox
 
+![Muse Toolbox](assets/banner-muse-toolbox.svg)
+
 Un hub communautaire pour les outils qui rendent une Muse personnelle
 plus capable et plus facile à vivre au quotidien : rituels de
 maintenance, connecteurs personnalisés, skills et les modèles qui les
