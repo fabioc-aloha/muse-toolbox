@@ -15,6 +15,21 @@ Each skill entry carries:
 - **Failure modes**: what it does when its assumptions break
 - **Origin**: the real work it was distilled from
 
+## The DJ skills
+
+Three working skills from a real personal music practice, method
+first, taste profile left with the owner:
+
+- **[Spotify DJ](spotify-dj.md)**: journey sets from the owner's
+  real library and taste profile, exact recordings, read-back
+  verification, and the public/private playlist lesson.
+- **[YouTube DJ (VJ)](youtube-dj.md)**: the video twin. Draft
+  first, every video verified live, HD official first, visibility
+  offered at every build.
+- **[Apple Music DJ](apple-music-dj.md)**: the mirror. Proven sets
+  transferred track by track with exact title, artist, and
+  duration matching, order preserved, verified per playlist.
+
 ## Seeded entries (full text in preparation)
 
 - **Anti-hallucination discipline**: verify before claiming: a
