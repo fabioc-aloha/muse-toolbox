@@ -114,6 +114,10 @@ says what it cannot do, in the tool itself).
 
 ## Related projects
 
+- [Freddy Method DJ](https://github.com/fabioc-aloha/freddy-method-dj):
+  the Spotify, YouTube, and Apple Music DJ skills plus YouTube
+  Research, by the same author. The DJ entries in the Skills
+  catalogue above point there.
 - [Alex ACT ONE: Muse edition](https://github.com/fabioc-aloha/Alex_ACT_ONE_Muse):
   the Artificial Critical Thinking framework, adapted for Muse by
   the same author. Several Toolbox patterns, including the
