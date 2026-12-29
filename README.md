@@ -1,5 +1,7 @@
 # Muse Toolbox
 
+**Languages:** English · [Español](README.es.md) · [Português](README.pt.md) · [Deutsch](README.de.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [العربية](README.ar.md) · [हिन्दी](README.hi.md) · [繁體中文](README.zh-TW.md)
+
 A community hub for the tools that make a personal Muse more capable and
 easier to live with: maintenance rituals, custom connectors, skills, and the
 patterns behind them.
