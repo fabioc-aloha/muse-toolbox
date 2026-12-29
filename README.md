@@ -72,6 +72,14 @@ before adopting or contributing an entry.
 - **Environment Backup**: a differential backup of the assistant's
   environment to a private GitHub repo, built to survive rate limits.
 
+### Spaces: [spaces/](spaces/)
+
+Specs for Spaces that make the environment visible, adapted from
+the parts of the community Muse OS project worth keeping: a
+[VM Monitor](spaces/vm-monitor.md) with real measurements, a
+[Spaces Launcher](spaces/spaces-launcher.md) over the real Spaces
+catalog, and a read-only [Workspace Explorer](spaces/workspace-explorer.md).
+
 ### Connectors: [connectors/](connectors/)
 
 Custom connectors that go beyond the standard set.
@@ -101,6 +109,17 @@ says what it cannot do, in the tool itself).
   unavailable, the tool says so instead of estimating silently.
 - No personal data. Contributions are scrubbed of names, addresses,
   account details, and private content before they land here.
+
+## Related projects
+
+- [Alex ACT ONE: Muse edition](https://github.com/fabioc-aloha/Alex_ACT_ONE_Muse):
+  the Artificial Critical Thinking framework, adapted for Muse by
+  the same author. Several Toolbox patterns, including the
+  anti-hallucination discipline in the Skills catalogue, grew out
+  of that work.
+- [Muse OS](https://github.com/fuzionix/muse-os) by fuzionix: the
+  community project whose spec-first distribution model this repo
+  follows, and the source of the Spaces adaptations above.
 
 ## Contributing
 
