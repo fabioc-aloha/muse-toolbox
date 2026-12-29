@@ -33,6 +33,14 @@ Every entry is a folder or a Markdown file with these parts:
 - **Tested claims only.** If you state a number, it came from a real
   run, and the entry says when and how it was measured.
 
+## Credit
+
+**Contributors are credited, always.** Your name or GitHub
+handle goes in the README's Credits section and in the release
+notes for the version that ships your work. Adopted work keeps
+its original authors' names on it; say who you adopted from in
+your entry.
+
 ## Process
 
 Open a pull request. The maintainer's Muse reviews for the rules

@@ -112,6 +112,26 @@ says what it cannot do, in the tool itself).
 - No personal data. Contributions are scrubbed of names, addresses,
   account details, and private content before they land here.
 
+## Credits
+
+Adopted work keeps its authors' names on it:
+
+- The three Space specs (VM Monitor, Spaces Launcher,
+  Workspace Explorer) were adapted from **Muse OS** by
+  [fuzionix](https://github.com/fuzionix/muse-os) (Taylon Chan),
+  the community project that showed a Muse building its own
+  instruments, spec-first. The idea is his; the adaptation to a
+  real workspace is ours.
+- Everything else here grew out of Fabio Correa's own working
+  Muse environment and is published so other owners can adopt
+  it the same way.
+
+**Contributors are credited, always.** If you contribute a
+ritual, a connector, a skill, a translation, a fix, or a field
+report, your name or GitHub handle goes in this section and in
+the release notes for the version that ships your work. Credit
+is not a favor here; it is part of the deal.
+
 ## Related projects
 
 - [Freddy Method DJ](https://github.com/fabioc-aloha/freddy-method-dj):

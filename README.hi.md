@@ -120,6 +120,15 @@ Muse OS परियोजना के उन हिस्सों से ल�
 - कोई निजी डेटा नहीं. योगदान यहाँ आने से पहले नामों, पतों, खाता
   विवरणों और निजी सामग्री से साफ़ किए जाते हैं.
 
+## श्रेय
+
+अपनाए गए काम पर उसके लेखकों के नाम बने रहते हैं:
+
+- तीनों Space specs (VM Monitor, Spaces Launcher, Workspace Explorer) **Muse OS** से लिए गए हैं, जिसे [fuzionix](https://github.com/fuzionix/muse-os) (Taylon Chan) ने बनाया, वह community project जिसने दिखाया कि एक Muse अपने औज़ार खुद बना सकता है, spec-first तरीके से. विचार उनका है; असली workspace के लिए अनुकूलन हमारा है.
+- यहाँ बाकी सब कुछ Fabio Correa के अपने कार्यरत Muse environment से विकसित हुआ है और इसलिए प्रकाशित किया गया है ताकि अन्य मालिक भी उसी तरह इसे अपना सकें.
+
+**योगदानकर्ताओं को हमेशा श्रेय दिया जाता है.** यदि आप कोई ritual, connector, skill, अनुवाद, सुधार या field report योगदान करते हैं, तो आपका नाम या GitHub handle इस अनुभाग में और उस version के release notes में आएगा जिसमें आपका काम शामिल होगा. श्रेय यहाँ कोई एहसान नहीं है; यह सौदे का हिस्सा है.
+
 ## संबंधित परियोजनाएँ
 
 - [Freddy Method DJ](https://github.com/fabioc-aloha/freddy-method-dj):

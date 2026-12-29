@@ -123,6 +123,26 @@ na própria ferramenta).
 - Sem dados pessoais. As contribuições são limpas de nomes, endereços,
   detalhes de contas e conteúdo privado antes de chegarem aqui.
 
+## Créditos
+
+O trabalho adotado mantém os nomes de seus autores:
+
+- As três especificações de Spaces (VM Monitor, Spaces Launcher,
+  Workspace Explorer) foram adaptadas do **Muse OS**, de
+  [fuzionix](https://github.com/fuzionix/muse-os) (Taylon Chan),
+  o projeto comunitário que mostrou um Muse construindo seus
+  próprios instrumentos, spec-first. A ideia é dele; a adaptação
+  para um workspace real é nossa.
+- Todo o resto aqui nasceu do ambiente Muse de trabalho do
+  próprio Fabio Correa e é publicado para que outros donos possam
+  adotá-lo da mesma forma.
+
+**Quem contribui recebe crédito, sempre.** Se você contribuir com
+um ritual, um conector, uma habilidade, uma tradução, uma correção
+ou um relato de campo, seu nome ou seu usuário do GitHub vai para
+esta seção e para as notas da versão que lança o seu trabalho. O
+crédito não é um favor aqui; é parte do acordo.
+
 ## Projetos relacionados
 
 - [Freddy Method DJ](https://github.com/fabioc-aloha/freddy-method-dj):

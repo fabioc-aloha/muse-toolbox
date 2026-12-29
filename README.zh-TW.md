@@ -103,6 +103,15 @@ Spaces 目錄之上的 [Spaces Launcher](spaces/spaces-launcher.md),以及
 - 不含個人資料。貢獻在進到這裡之前,會清除姓名、地址、帳戶
   資訊和私人內容。
 
+## 致謝
+
+改編的作品會保留原作者的名字:
+
+- 三個 Space 規格 (VM Monitor、Spaces Launcher、Workspace Explorer) 改編自 [fuzionix](https://github.com/fuzionix/muse-os) (Taylon Chan) 的 **Muse OS**,那是展示 Muse 如何以 spec-first 方式打造自己工具的社群專案.想法是他的;將它改編到真實 workspace 則是我們的成果.
+- 這裡的其他內容都源自 Fabio Correa 自己使用中的 Muse 環境,公開出來是為了讓其他擁有者也能以相同方式採用.
+
+**貢獻者永遠會被署名致謝.** 如果你貢獻了 ritual、connector、skill、翻譯、修正或 field report,你的名字或 GitHub 帳號會出現在這個章節,以及收錄你作品的那個版本的 release notes 中.在這裡,致謝不是人情;它是約定的一部分.
+
 ## 相關專案
 
 - [Freddy Method DJ](https://github.com/fabioc-aloha/freddy-method-dj):

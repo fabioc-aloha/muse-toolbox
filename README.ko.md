@@ -113,6 +113,26 @@ README.md 와 AGENTS.md 를 읽은 뒤, 도구들을 한 번에 하나씩
 - 개인 데이터는 없습니다. 기여는 이름, 주소, 계정 정보, 비공개
   내용이 제거된 뒤에 이곳에 들어옵니다.
 
+## 크레딧
+
+도입한 작업에는 그 저자의 이름이 그대로 남습니다:
+
+- 세 가지 Space 스펙(VM Monitor, Spaces Launcher,
+  Workspace Explorer)은 [fuzionix](https://github.com/fuzionix/muse-os)
+  (Taylon Chan)의 **Muse OS** 를 각색한 것입니다. Muse OS 는
+  Muse 가 스펙 우선 방식으로 자신의 도구를 직접 만드는 모습을
+  보여 준 커뮤니티 프로젝트입니다. 아이디어는 그의 것이고,
+  실제 워크스페이스에 맞춘 각색은 우리의 것입니다.
+- 그 밖의 모든 것은 Fabio Correa 의 실제 Muse 환경에서
+  자라난 것으로, 다른 소유자들이 같은 방식으로 도입할 수
+  있도록 공개했습니다.
+
+**기여자는 항상 이름을 올립니다.** 의식, 커넥터, 스킬, 번역,
+수정, 현장 보고 중 어느 것을 기여하든, 당신의 이름이나 GitHub
+핸들이 이 섹션과 당신의 작업이 실리는 버전의 릴리스 노트에
+들어갑니다. 이름을 올리는 것은 여기서 호의가 아닙니다.
+약속의 일부입니다.
+
 ## 관련 프로젝트
 
 - [Freddy Method DJ](https://github.com/fabioc-aloha/freddy-method-dj):
