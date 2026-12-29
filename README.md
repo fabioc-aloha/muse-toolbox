@@ -126,6 +126,9 @@ says what it cannot do, in the tool itself).
 - [Muse OS](https://github.com/fuzionix/muse-os) by fuzionix: the
   community project whose spec-first distribution model this repo
   follows, and the source of the Spaces adaptations above.
+- [YouTube MCP Tools](https://github.com/fabioc-aloha/youtube-mcp-tools):
+  the MCP server behind the YouTube Research skill in Freddy
+  Method DJ, by the same author.
 
 ## Contributing
 
